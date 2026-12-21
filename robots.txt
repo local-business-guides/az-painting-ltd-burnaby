@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/az-painting-ltd-burnaby/sitemap.xml
+Sitemap: https://local-business-guides.github.io/az-painting-ltd-burnaby/news-sitemap.xml

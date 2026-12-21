@@ -32,6 +32,9 @@
 - [Interior Painters Vancouver for Homes and Businesses](https://local-business-guides.github.io/az-painting-ltd-burnaby/interior-painters-vancouver/): Interior Painters Vancouver for careful preparation and polished rooms. Serving Vancouver, call AZ Painting Ltd. to request a free consultation today.
 - [Painting Contractors Vancouver Property Owners Can Call](https://local-business-guides.github.io/az-painting-ltd-burnaby/painting-contractors-vancouver/): Painting Contractors Vancouver for homes and commercial spaces, with careful prep and a detailed estimate. Call AZ Painting Ltd. for a free consultation.
 
+## Newsroom
+- [Vancouver Businesses Get New AZ Painting Ltd. Guide and Audio on Commercial Painting](https://local-business-guides.github.io/az-painting-ltd-burnaby/news/2026-12-21-vancouver-businesses-get-new-az-painting-ltd-guide/): AZ Painting Ltd. has published a guide, podcast episode and SoundCloud audio version on commercial painting in Vancouver. (2026-12-21)
+
 ## Pages
 - [Commercial Painters Vancouver in Burnaby, British Columbia](https://local-business-guides.github.io/az-painting-ltd-burnaby/): Get careful preparation and clean workmanship for your Burnaby home or commercial painting project. Call +1778-231-6622.
 - [About AZ Painting Ltd. in Burnaby](https://local-business-guides.github.io/az-painting-ltd-burnaby/about/): About AZ Painting Ltd., Burnaby.
@@ -39,3 +42,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/az-painting-ltd-burnaby/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/az-painting-ltd-burnaby/news/rss.xml)
