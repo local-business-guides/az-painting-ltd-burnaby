@@ -21,8 +21,8 @@
 - Water damage restoration service
 
 ## Guides
-- [Commercial Painters Vancouver for Your Workplace](https://local-business-guides.github.io/az-painting-ltd-burnaby/commercial-painters-vancouver/): Commercial Painters Vancouver can refresh your workplace with careful prep and clean workmanship. Serving Vancouver, call AZ Painting Ltd. to discuss your pro
 - [Commercial Painting Contractors Vancouver Businesses Can Call](https://local-business-guides.github.io/az-painting-ltd-burnaby/commercial-painting-contractors-vancouver/): Commercial Painting Contractors Vancouver can help clarify scope, prep, and finishes for your property. Serving Vancouver, call AZ Painting Ltd. to plan a con
+- [Commercial Painters Vancouver for Your Workplace](https://local-business-guides.github.io/az-painting-ltd-burnaby/commercial-painters-vancouver/): Commercial Painters Vancouver can refresh your workplace with careful prep and clean workmanship. Serving Vancouver, call AZ Painting Ltd. to discuss your pro
 - [Industrial Painters Vancouver for Facility Projects](https://local-business-guides.github.io/az-painting-ltd-burnaby/industrial-painters-vancouver/): Industrial Painters Vancouver can help plan surface preparation and coatings for your facility. Contact AZ Painting Ltd. in Vancouver for a consultation.
 - [Strata Painting Vancouver for Shared Properties](https://local-business-guides.github.io/az-painting-ltd-burnaby/strata-painting-vancouver/): Strata Painting Vancouver planning helps clarify common areas, repairs, and finishes. Contact AZ Painting Ltd. in Vancouver to request a free consultation.
 - [Office Painters Vancouver for Thoughtful Workspaces](https://local-business-guides.github.io/az-painting-ltd-burnaby/office-painters-vancouver/): Office Painters Vancouver for careful project planning and polished workspaces. Contact AZ Painting Ltd. in Vancouver to discuss your office repaint.
@@ -33,6 +33,7 @@
 - [Painting Contractors Vancouver Property Owners Can Call](https://local-business-guides.github.io/az-painting-ltd-burnaby/painting-contractors-vancouver/): Painting Contractors Vancouver for homes and commercial spaces, with careful prep and a detailed estimate. Call AZ Painting Ltd. for a free consultation.
 
 ## Newsroom
+- [Vancouver Businesses Can Read and Hear AZ Painting's New Commercial Guide](https://local-business-guides.github.io/az-painting-ltd-burnaby/news/2026-12-22-vancouver-businesses-can-read-and-hear-az-painting/): AZ Painting Ltd. has published a commercial painting guide, a podcast episode and a SoundCloud audio version for Vancouver-area businesses. (2026-12-22)
 - [Vancouver Businesses Get New AZ Painting Ltd. Guide and Audio on Commercial Painting](https://local-business-guides.github.io/az-painting-ltd-burnaby/news/2026-12-21-vancouver-businesses-get-new-az-painting-ltd-guide/): AZ Painting Ltd. has published a guide, podcast episode and SoundCloud audio version on commercial painting in Vancouver. (2026-12-21)
 
 ## Pages
@@ -43,3 +44,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/az-painting-ltd-burnaby/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/az-painting-ltd-burnaby/news/rss.xml)
+- [Main resource site](https://az-painting-burnaby.localwebsites.chatgpt.site/)
